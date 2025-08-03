@@ -1,0 +1,137 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f9f9f9;
+}
+
+.container {
+  display: flex;
+  justify-content: space-between;  
+}
+
+/* Barra lateral */
+.sidebar {
+  width: 200px;
+  background-color: #fff;
+  border-right: 1px solid #ddd;
+  padding: 20px 10px;
+  height: 100vh;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+}
+
+.sidebar li {
+  padding: 10px 0;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+/* Conteúdo principal */
+.main-content {
+  flex: 1;
+  padding: 20px;
+}
+
+.video-box {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 15px;
+}
+
+.video-image {
+  width: 60%;
+  margin-left: -200px;
+  height: auto;
+  border: 1px solid #ccc;
+  
+}
+
+/* Botões estilo YouTube */
+.video-actions {
+  display: flex;
+  gap: 12px;
+  justify-content: flex-start;
+}
+
+.action-button {
+  background-color: transparent;
+  border: none;
+  font-size: 14px;
+  color: #0f0f0f;
+  cursor: pointer;
+  padding: 8px 12px;
+  border-radius: 4px;
+  transition: background-color 0.2s;
+}
+
+.action-button:hover {
+  background-color: #e5e5e5;
+}
+
+.subscribe-button {
+  background-color: #cc0000;
+  color: white;
+  font-weight: bold;
+  padding: 8px 16px;
+  border-radius: 20px;
+  border: none;
+  cursor: pointer;
+}
+
+.subscribe-button:hover {
+  background-color: #b30000;
+}
+
+.bell-button {
+  font-size: 18px;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+  color: #cc0000;
+  margin-bottom: 10px;
+    display: flex;
+  gap: 10px;
+  
+}
+ 
+
+.user {
+  font-size: 24px;
+  color: #0f0f0f;
+  margin-left: 10px;
+  display: flex;
+  align-content: flex-start;
+  gap: 10px;
+}
+
+.in {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  margin-left: 10px;
+  display: flex
+;
+}
+
+p {
+    text-align: left;
+}
+
+.as {
+
+    width: 70px;
+}
+
+.sugestoes {
+
+    background-color: lightgray;
+}
+
